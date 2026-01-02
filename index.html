@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<title>Garry's Mod Metrostroi Hungary | Támogatás</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* 🌌 ANIMÁLT HÁTTÉR */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: #fff;
+    background: radial-gradient(circle at bottom, #0b1d2a, #05070d);
+    overflow-x: hidden;
+}
+
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.stars::after {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, #fff, transparent),
+        radial-gradient(1px 1px at 80% 40%, #fff, transparent),
+        radial-gradient(1.5px 1.5px at 50% 80%, #fff, transparent),
+        radial-gradient(1px 1px at 70% 10%, #fff, transparent);
+    animation: moveStars 60s linear infinite;
+}
+
+@keyframes moveStars {
+    from { transform: translateY(0); }
+    to { transform: translateY(-50%); }
+}
+
+/* FEJLÉC */
+header {
+    text-align: center;
+    padding: 90px 20px;
+}
+
+header h1 {
+    font-size: 46px;
+    text-shadow: 0 0 25px #00eaff;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.85;
+}
+
+/* LAYOUT */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 35px;
+    box-shadow: 0 25px 45px rgba(0,0,0,0.6);
+    transform: perspective(1200px) rotateX(1deg);
+}
+
+.card h2 {
+    color: #00eaff;
+    margin-top: 0;
+}
+
+.card h3 {
+    margin-top: 25px;
+}
+
+.highlight {
+    color: #00ffd5;
+    font-weight: bold;
+}
+
+/* 🎮 IKONOK */
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-size: 48px;
+    margin: 30px 0;
+}
+
+.icon {
+    transition: transform 0.3s, text-shadow 0.3s;
+}
+
+.icon:hover {
+    transform: translateY(-8px) scale(1.2);
+    text-shadow: 0 0 20px #00eaff;
+}
+
+/* LISTÁK */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* 💳 TÁMOGATÁS */
+.support-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.support-button {
+    display: inline-block;
+    padding: 20px 55px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #000;
+    background: linear-gradient(135deg, #00eaff, #00ffb3);
+    border-radius: 60px;
+    text-decoration: none;
+    box-shadow:
+        0 18px 35px rgba(0,234,255,0.7),
+        inset 0 -4px 0 rgba(0,0,0,0.3);
+    transition: all 0.25s ease;
+}
+
+.support-button:hover {
+    transform: translateY(-6px) scale(1.06);
+    box-shadow:
+        0 28px 55px rgba(0,234,255,1);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: rgba(0,0,0,0.5);
+    font-size: 14px;
+    opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<header>
+    <h1>Garry's Mod Metrostroi Hungary</h1>
+    <p>Magyar Metrostroi közösségi szerver</p>
+</header>
+
+<div class="container">
+
+    <div class="icons">
+        <div class="icon">🎮</div>
+        <div class="icon">🚇</div>
+        <div class="icon">🛠️</div>
+    </div>
+
+    <div class="card">
+        <h2>🚇 A szerverről</h2>
+        <p>
+            A <span class="highlight">Garry's Mod Metrostroi Hungary</span> egy
+            magyar közösségi Metrostroi szerver, amely a realisztikus
+            vasúti élményre és stabil működésre épül.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>💙 Mire fordítjuk a támogatásokat?</h2>
+        <p class="highlight">
+            Minden támogatás 100%-ban a szerver működtetésére és fejlesztésére megy.
+        </p>
+
+        <h3>🖥️ Szerver futtatása</h3>
+        <ul>
+            <li>szerverbérlés és infrastruktúra</li>
+            <li>folyamatos 0–24 elérhetőség</li>
+            <li>adatmentések és védelem</li>
+        </ul>
+
+        <h3>🛠️ Fejlesztés</h3>
+        <ul>
+            <li>optimalizálás és hibajavítás</li>
+            <li>új funkciók és beállítások</li>
+        </ul>
+
+        <h3>🚇 Tartalmak</h3>
+        <ul>
+            <li>új járművek és pályák</li>
+            <li>magyar közösségre szabott megoldások</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>📊 Mire ment eddig a támogatás?</h2>
+
+        <p>🖥️ Szerverbérlés – <strong>45%</strong></p>
+        <p>🛠️ Fejlesztés – <strong>30%</strong></p>
+        <p>🚇 Tartalmak – <strong>15%</strong></p>
+        <p>🔐 Biztonság – <strong>10%</strong></p>
+    </div>
+
+    <div class="card">
+        <h2>❓ Gyakori kérdések (GYIK)</h2>
+
+        <h3>Kötelező támogatni?</h3>
+        <p>Nem, a támogatás teljesen önkéntes.</p>
+
+        <h3>Biztonságos a fizetés?</h3>
+        <p>Igen, a fizetés a vps4you.hu rendszerén keresztül történik.</p>
+
+        <h3>Kapok valamit cserébe?</h3>
+        <p>A támogatás a szerver fennmaradását szolgálja.</p>
+    </div>
+
+    <div class="support-section">
+        <h2>💳 Szerver támogatása</h2>
+        <a class="support-button"
+           href="https://vps4you.hu/servicepay.php?service=399730"
+           target="_blank">
+           🚆 TÁMOGATOM A SZERVERT
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Garry's Mod Metrostroi Hungary
+</footer>
+
+</body>
+</html>
